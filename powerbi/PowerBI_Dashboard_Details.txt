@@ -1,0 +1,30 @@
+POWER BI DASHBOARD DETAILS
+
+Project: Health Insurance Analytics
+
+Data Source:
+SQL Server - HealthInsuranceDB
+
+Imported View:
+dbo.vw_HealthInsuranceDashboard
+
+Total Records: 4500
+
+KPI Cards:
+1. Total Claims
+2. Total Claim Amount
+3. Average Claim Amount
+4. Approved Claims
+5. Denied Claims
+6. Pending Claims
+
+Visualizations:
+1. Claim Status
+2. Monthly Claims Trend
+3. Provider Specialty
+4. Claim Type
+5. Submission Method
+6. Age Group
+7. Gender
+
+Tool Used: Microsoft Power BI

@@ -1,0 +1,70 @@
+Data Dictionary म्हणजे आपल्या Dataset मधील प्रत्येक Column काय दर्शवतो याची माहिती.
+
+HEALTH INSURANCE ANALYTICS
+DATA DICTIONARY
+
+1. ClaimID
+Unique identification number of each claim.
+
+2. PatientID
+Unique identification number of the patient.
+
+3. ProviderID
+Unique identification number of the healthcare provider.
+
+4. ClaimAmount
+Amount requested for the insurance claim.
+
+5. ClaimDate
+Date when the claim was submitted.
+
+6. DiagnosisCode
+Medical diagnosis code.
+
+7. ProcedureCode
+Medical procedure code.
+
+8. PatientAge
+Age of the patient.
+
+9. PatientGender
+Gender of the patient.
+
+10. ProviderSpecialty
+Specialization of the healthcare provider.
+
+11. ClaimStatus
+Status of the claim: Approved, Denied or Pending.
+
+12. ClaimType
+Type of insurance claim.
+
+13. ClaimSubmissionMethod
+Method used to submit the claim.
+
+14. AgeGroup
+Patient age category.
+
+15. ClaimAmountBand
+Claim amount category.
+
+16. ProviderLocation
+Location of the healthcare provider.
+
+17. ClaimYear
+Year of claim submission.
+
+18. ClaimMonth
+Month number of claim submission.
+
+19. ClaimQuarter
+Quarter of claim submission.
+
+20. InvalidAgeFlag
+Indicates invalid patient age records.
+
+21. InvalidClaimAmountFlag
+Indicates invalid claim amount records.
+
+22. InvalidIncomeFlag
+Indicates invalid patient income records.

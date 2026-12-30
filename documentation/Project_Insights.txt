@@ -1,0 +1,44 @@
+HEALTH INSURANCE ANALYTICS
+PROJECT INSIGHTS
+
+1. Total Claims
+The dataset contains 4500 insurance claims.
+
+2. Claim Amount
+Total Claim Amount: 22,563,917.4
+Average Claim Amount: 5,014.2
+
+3. Claim Status
+Approved Claims: 1522
+Denied Claims: 1512
+Pending Claims: 1466
+
+4. Provider Specialty
+Pediatrics has the highest number of claims
+with 955 records.
+
+5. Claim Type
+Outpatient has the highest number of claims
+with 1152 records.
+
+6. Submission Method
+Paper submission has the highest number
+of claims with 1544 records.
+
+7. Age Group
+The 60+ age group has the highest number
+of claims with 1793 records.
+
+8. Gender
+Female Claims: 2282
+Male Claims: 2218
+
+9. Claim Amount Band
+High: 2275
+Medium: 1779
+Low: 446
+
+CONCLUSION
+This project helps understand health insurance
+claim distribution, claim amounts, patient
+demographics and provider-related patterns.

@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+openpyxl
+
+
+Library	    uses
+Pandas	    Data Cleaning and Analysis
+NumPy	    Numerical Operations
+Matplotlib	Charts
+OpenPyXL	Excel File Reading

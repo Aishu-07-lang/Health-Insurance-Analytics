@@ -1,0 +1,27 @@
+HEALTH INSURANCE ANALYTICS
+PROJECT METHODOLOGY
+
+Step 1: Data Collection
+Collected 4500 health insurance claim records.
+
+Step 2: Data Cleaning
+Used Python Pandas and NumPy to clean and
+prepare the dataset.
+
+Step 3: SQL Database
+Imported cleaned data into SQL Server.
+Created tables, queries and dashboard view.
+
+Step 4: Data Analysis
+Analyzed claim status, claim types, provider
+specialties and patient demographics.
+
+Step 5: Excel Analysis
+Created Pivot Tables, Pivot Charts and Slicers.
+
+Step 6: Power BI Visualization
+Created KPI cards and interactive dashboard.
+
+Step 7: Insights
+Identified claim distribution, claim amounts
+and data quality issues.
